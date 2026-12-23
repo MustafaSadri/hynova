@@ -346,7 +346,7 @@ type CheckoutT = (typeof translations)["en" | "ru"]["checkout"];
 
 function CheckoutForm({
   product,
-  t,
+  t: baseT,
   language,
 }: {
   product: CatalogProduct;
@@ -354,6 +354,9 @@ function CheckoutForm({
   language: "en" | "ru";
 }) {
   const info = productInfo(product, language);
+  // Upcoming products are pre-booked: same form, pre-booking wording.
+  const prebook = product.line === "research";
+  const t = prebook ? { ...baseT, ...baseT.prebook } : baseT;
 
   const [strengthIndex, setStrengthIndex] = useState(0);
   const [qty, setQty] = useState(1);
@@ -525,7 +528,7 @@ function CheckoutForm({
     <section className="relative px-4 pt-28 pb-24 sm:px-6 md:pt-36 md:pb-32">
       <div className="mx-auto max-w-6xl">
         <Link
-          href="/#portfolio"
+          href={prebook ? "/#upcoming" : "/#portfolio"}
           className="inline-flex items-center gap-1.5 text-sm text-neutral-500 transition-colors hover:text-neutral-900"
         >
           <ArrowLeft className="size-4" />

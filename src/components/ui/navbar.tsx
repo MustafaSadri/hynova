@@ -65,8 +65,8 @@ export function Navbar() {
     {
       id: 6,
       title: t.research,
-      url: isHome ? "#research" : "/#research",
-      onClick: isHome ? scrollToId("research") : undefined,
+      url: isHome ? "#upcoming" : "/#upcoming",
+      onClick: isHome ? scrollToId("upcoming") : undefined,
     },
     { id: 4, title: t.quality, url: "/quality-compliance" },
     {

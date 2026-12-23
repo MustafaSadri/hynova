@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight, FlaskConical } from "lucide-react";
+import { CalendarClock, Sparkles } from "lucide-react";
 import { RESEARCH_CATALOG, formatDoses, formatRub, lowestPrice } from "@/lib/catalog";
 import { useLanguage } from "@/lib/language-context";
 import { translations } from "@/lib/translations";
@@ -13,7 +13,7 @@ export function ResearchProducts() {
   const portfolio = translations[language].portfolio;
 
   return (
-    <section id="research" className="relative px-6 pt-16 pb-8 md:pt-24 md:pb-12">
+    <section id="upcoming" className="relative px-6 pt-16 pb-8 md:pt-24 md:pb-12">
       <div className="mx-auto max-w-6xl">
         <div className="mb-4 max-w-2xl">
           <span className="inline-flex items-center rounded-full border border-neutral-200 bg-neutral-50 px-3 py-1 text-sm tracking-wide text-neutral-500">
@@ -26,10 +26,6 @@ export function ResearchProducts() {
             </span>
           </h2>
           <p className="mt-5 text-base leading-relaxed text-neutral-500">{t.subtitle}</p>
-          <p className="mt-3 inline-flex items-center gap-2 text-xs font-medium tracking-wide text-amber-700 uppercase">
-            <FlaskConical className="size-4" strokeWidth={1.75} />
-            {t.disclaimer}
-          </p>
         </div>
 
         <div className="mt-12 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
@@ -52,6 +48,10 @@ export function ResearchProducts() {
                     className="object-cover"
                     sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
                   />
+                  <span className="absolute top-3 left-3 inline-flex items-center gap-1.5 rounded-full bg-white/90 px-3 py-1 text-xs font-medium text-teal-700 shadow-sm backdrop-blur">
+                    <Sparkles className="size-3.5" />
+                    {t.comingSoon}
+                  </span>
                 </div>
 
                 <div className="flex flex-1 flex-col gap-3 p-6">
@@ -77,8 +77,8 @@ export function ResearchProducts() {
                       href={`/checkout?product=${product.id}`}
                       className="inline-flex h-10 items-center gap-2 rounded-full bg-gradient-to-r from-teal-500 to-cyan-500 px-5 text-sm font-medium text-white shadow-[0_8px_20px_rgba(13,148,136,0.25)] transition hover:from-teal-400 hover:to-cyan-400"
                     >
-                      {portfolio.buyNow}
-                      <ArrowRight className="size-4" />
+                      <CalendarClock className="size-4" />
+                      {t.prebook}
                     </Link>
                   </div>
                 </div>

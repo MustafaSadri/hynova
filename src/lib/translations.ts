@@ -9,7 +9,7 @@ export const translations = {
     nav: {
       home: "Home",
       portfolio: "Portfolio",
-      research: "Research",
+      research: "Coming Soon",
       about: "About Us",
       quality: "Quality & Compliance",
       contact: "Contact",
@@ -99,73 +99,74 @@ export const translations = {
       },
     },
     research: {
-      eyebrow: "Research Peptides",
-      headingPlain: "Research ",
-      headingHighlight: "Peptides.",
+      eyebrow: "Coming Soon",
+      headingPlain: "Upcoming ",
+      headingHighlight: "New Products.",
       subtitle:
-        "Lyophilized research peptides, ≥99% purity by HPLC, stored at 2–8 °C.",
-      disclaimer: "For research use only. Not for human consumption.",
+        "Our next releases are on their way. Pre-book now and we'll reserve your order as soon as they arrive.",
+      comingSoon: "Coming soon",
+      prebook: "Pre-book",
       packsLabel: "Packs",
       products: {
         epitalon: {
           title: "Epitalon",
           subtitle: "Peptide",
           description:
-            "Synthetic tetrapeptide studied in research on cellular ageing and telomere biology.",
+            "Synthetic tetrapeptide associated with cellular ageing and telomere biology.",
         },
         ghkCu: {
           title: "GHK-Cu",
           subtitle: "Copper Tripeptide-1",
           description:
-            "Copper-binding tripeptide studied in skin and tissue regeneration research.",
+            "Copper-binding tripeptide known for its role in skin and tissue regeneration.",
         },
         klow: {
           title: "KLOW",
           subtitle: "Peptide Complex",
           description:
-            "Multi-peptide research complex supplied as a single lyophilized vial.",
+            "Multi-peptide complex supplied in a single lyophilized vial.",
         },
         kpv: {
           title: "KPV",
           subtitle: "Tripeptide",
           description:
-            "C-terminal tripeptide of α-MSH studied in inflammation research.",
+            "Tripeptide fragment of α-MSH known for its anti-inflammatory activity.",
         },
         motsC: {
           title: "MOTS-c",
           subtitle: "Peptide",
           description:
-            "Mitochondria-derived peptide studied in metabolic research.",
+            "Mitochondria-derived peptide involved in metabolic regulation.",
         },
         selank: {
           title: "Selank",
           subtitle: "Peptide",
           description:
-            "Synthetic heptapeptide analogue of tuftsin studied in neuroscience research.",
+            "Synthetic heptapeptide, an analogue of the natural peptide tuftsin.",
         },
         semax: {
           title: "Semax",
           subtitle: "Peptide",
           description:
-            "Synthetic ACTH(4–10) analogue studied in neuroscience research.",
+            "Synthetic peptide analogue of ACTH(4–10).",
         },
         sermorelin: {
           title: "Sermorelin",
           subtitle: "Peptide",
           description:
-            "GHRH(1–29) analogue studied in growth hormone research.",
+            "GHRH(1–29) analogue that supports natural growth hormone release.",
         },
         tb500: {
           title: "TB-500",
           subtitle: "Thymosin Beta-4",
           description:
-            "Synthetic thymosin beta-4 fragment studied in tissue repair research.",
+            "Synthetic fragment of thymosin beta-4, associated with tissue repair.",
         },
         tesamorelin: {
           title: "Tesamorelin",
           subtitle: "Peptide",
           description:
-            "Stabilised GHRH analogue studied in growth hormone research.",
+            "Stabilised GHRH analogue that supports growth hormone release.",
         },
       },
     },
@@ -470,6 +471,19 @@ export const translations = {
       continueShopping: "Continue shopping",
       productNotFound: "Choose a product to start your order.",
       goToPortfolio: "Go to portfolio",
+      prebook: {
+        back: "Back to new products",
+        headingPlain: "Pre-book ",
+        headingHighlight: "Now.",
+        subtitle: "This product is coming soon. Reserve it now and we'll ship it as soon as it arrives.",
+        placeOrder: "Confirm pre-booking",
+        pay: "Pre-book · pay {amount}",
+        successTitle: "Thank you, your pre-booking is confirmed.",
+        successBodyCod:
+          "Our manager will call you when the product arrives. You'll pay the courier on delivery.",
+        successBodyCard:
+          "Your payment was successful. Our manager will call you as soon as the product arrives.",
+      },
     },
   },
 
@@ -477,7 +491,7 @@ export const translations = {
     nav: {
       home: "Главная",
       portfolio: "Портфолио",
-      research: "Исследования",
+      research: "Скоро",
       about: "О нас",
       quality: "Контроль качества",
       contact: "Контакты",
@@ -569,73 +583,74 @@ export const translations = {
       },
     },
     research: {
-      eyebrow: "Исследовательские пептиды",
-      headingPlain: "Исследовательские ",
-      headingHighlight: "пептиды.",
+      eyebrow: "Скоро в продаже",
+      headingPlain: "Новые ",
+      headingHighlight: "продукты.",
       subtitle:
-        "Лиофилизированные исследовательские пептиды, чистота ≥99% по ВЭЖХ, хранение при 2–8 °C.",
-      disclaimer: "Только для исследовательских целей. Не для употребления человеком.",
+        "Наши новинки уже в пути. Оформите предзаказ сейчас — мы зарезервируем ваш заказ, как только они поступят.",
+      comingSoon: "Скоро",
+      prebook: "Предзаказ",
       packsLabel: "Упаковки",
       products: {
         epitalon: {
           title: "Epitalon",
           subtitle: "Пептид",
           description:
-            "Синтетический тетрапептид, изучаемый в исследованиях клеточного старения и биологии теломер.",
+            "Синтетический тетрапептид, связанный с процессами клеточного старения и биологией теломер.",
         },
         ghkCu: {
           title: "GHK-Cu",
           subtitle: "Медный трипептид-1",
           description:
-            "Медьсвязывающий трипептид, изучаемый в исследованиях регенерации кожи и тканей.",
+            "Медьсвязывающий трипептид, известный своей ролью в регенерации кожи и тканей.",
         },
         klow: {
           title: "KLOW",
           subtitle: "Пептидный комплекс",
           description:
-            "Многокомпонентный исследовательский пептидный комплекс в одном лиофилизированном флаконе.",
+            "Многокомпонентный пептидный комплекс в одном лиофилизированном флаконе.",
         },
         kpv: {
           title: "KPV",
           subtitle: "Трипептид",
           description:
-            "C-концевой трипептид α-МСГ, изучаемый в исследованиях воспалительных процессов.",
+            "Трипептидный фрагмент α-МСГ, известный своим противовоспалительным действием.",
         },
         motsC: {
           title: "MOTS-c",
           subtitle: "Пептид",
           description:
-            "Пептид митохондриального происхождения, изучаемый в метаболических исследованиях.",
+            "Пептид митохондриального происхождения, участвующий в регуляции метаболизма.",
         },
         selank: {
           title: "Selank",
           subtitle: "Пептид",
           description:
-            "Синтетический гептапептид — аналог туфтсина, изучаемый в нейробиологических исследованиях.",
+            "Синтетический гептапептид — аналог природного пептида туфтсина.",
         },
         semax: {
           title: "Semax",
           subtitle: "Пептид",
           description:
-            "Синтетический аналог АКТГ(4–10), изучаемый в нейробиологических исследованиях.",
+            "Синтетический пептидный аналог АКТГ(4–10).",
         },
         sermorelin: {
           title: "Sermorelin",
           subtitle: "Пептид",
           description:
-            "Аналог ГРГ(1–29), изучаемый в исследованиях гормона роста.",
+            "Аналог ГРГ(1–29), поддерживающий естественную выработку гормона роста.",
         },
         tb500: {
           title: "TB-500",
           subtitle: "Тимозин бета-4",
           description:
-            "Синтетический фрагмент тимозина бета-4, изучаемый в исследованиях восстановления тканей.",
+            "Синтетический фрагмент тимозина бета-4, связанный с восстановлением тканей.",
         },
         tesamorelin: {
           title: "Tesamorelin",
           subtitle: "Пептид",
           description:
-            "Стабилизированный аналог ГРГ, изучаемый в исследованиях гормона роста.",
+            "Стабилизированный аналог ГРГ, поддерживающий выработку гормона роста.",
         },
       },
     },
@@ -940,6 +955,19 @@ export const translations = {
       continueShopping: "Продолжить покупки",
       productNotFound: "Выберите продукт, чтобы оформить заказ.",
       goToPortfolio: "Перейти в портфолио",
+      prebook: {
+        back: "Назад к новинкам",
+        headingPlain: "Оформление ",
+        headingHighlight: "предзаказа.",
+        subtitle: "Этот продукт скоро поступит в продажу. Зарезервируйте его сейчас — мы отправим заказ сразу после поступления.",
+        placeOrder: "Подтвердить предзаказ",
+        pay: "Предзаказ · оплатить {amount}",
+        successTitle: "Спасибо, ваш предзаказ оформлен.",
+        successBodyCod:
+          "Менеджер позвонит вам, когда продукт поступит. Оплата — курьеру при получении.",
+        successBodyCard:
+          "Оплата прошла успешно. Менеджер позвонит вам, как только продукт поступит.",
+      },
     },
   },
 } as const;
