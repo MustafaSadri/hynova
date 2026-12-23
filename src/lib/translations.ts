@@ -9,6 +9,7 @@ export const translations = {
     nav: {
       home: "Home",
       portfolio: "Portfolio",
+      research: "Research",
       about: "About Us",
       quality: "Quality & Compliance",
       contact: "Contact",
@@ -95,6 +96,77 @@ export const translations = {
         retatrutidePen: "2.5 · 5 · 10 mg",
         retatrutideVial: "10 · 20 · 40 · 60 mg",
         orforglipron: "0.8 · 2.5 · 5.5 · 9 · 14.5 mg",
+      },
+    },
+    research: {
+      eyebrow: "Research Peptides",
+      headingPlain: "Research ",
+      headingHighlight: "Peptides.",
+      subtitle:
+        "Lyophilized research peptides, ≥99% purity by HPLC, stored at 2–8 °C.",
+      disclaimer: "For research use only. Not for human consumption.",
+      packsLabel: "Packs",
+      products: {
+        epitalon: {
+          title: "Epitalon",
+          subtitle: "Peptide",
+          description:
+            "Synthetic tetrapeptide studied in research on cellular ageing and telomere biology.",
+        },
+        ghkCu: {
+          title: "GHK-Cu",
+          subtitle: "Copper Tripeptide-1",
+          description:
+            "Copper-binding tripeptide studied in skin and tissue regeneration research.",
+        },
+        klow: {
+          title: "KLOW",
+          subtitle: "Peptide Complex",
+          description:
+            "Multi-peptide research complex supplied as a single lyophilized vial.",
+        },
+        kpv: {
+          title: "KPV",
+          subtitle: "Tripeptide",
+          description:
+            "C-terminal tripeptide of α-MSH studied in inflammation research.",
+        },
+        motsC: {
+          title: "MOTS-c",
+          subtitle: "Peptide",
+          description:
+            "Mitochondria-derived peptide studied in metabolic research.",
+        },
+        selank: {
+          title: "Selank",
+          subtitle: "Peptide",
+          description:
+            "Synthetic heptapeptide analogue of tuftsin studied in neuroscience research.",
+        },
+        semax: {
+          title: "Semax",
+          subtitle: "Peptide",
+          description:
+            "Synthetic ACTH(4–10) analogue studied in neuroscience research.",
+        },
+        sermorelin: {
+          title: "Sermorelin",
+          subtitle: "Peptide",
+          description:
+            "GHRH(1–29) analogue studied in growth hormone research.",
+        },
+        tb500: {
+          title: "TB-500",
+          subtitle: "Thymosin Beta-4",
+          description:
+            "Synthetic thymosin beta-4 fragment studied in tissue repair research.",
+        },
+        tesamorelin: {
+          title: "Tesamorelin",
+          subtitle: "Peptide",
+          description:
+            "Stabilised GHRH analogue studied in growth hormone research.",
+        },
       },
     },
     comparison: {
@@ -359,6 +431,7 @@ export const translations = {
       cardholder: "Cardholder name",
       cardSecureNote: "Protected by 3-D Secure. Payment is processed by a licensed payment provider.",
       strength: "Strength",
+      pack: "Pack",
       quantity: "Quantity",
       subtotal: "Subtotal",
       delivery: "Delivery",
@@ -404,6 +477,7 @@ export const translations = {
     nav: {
       home: "Главная",
       portfolio: "Портфолио",
+      research: "Исследования",
       about: "О нас",
       quality: "Контроль качества",
       contact: "Контакты",
@@ -492,6 +566,77 @@ export const translations = {
         retatrutidePen: "2,5 · 5 · 10 мг",
         retatrutideVial: "10 · 20 · 40 · 60 мг",
         orforglipron: "0,8 · 2,5 · 5,5 · 9 · 14,5 мг",
+      },
+    },
+    research: {
+      eyebrow: "Исследовательские пептиды",
+      headingPlain: "Исследовательские ",
+      headingHighlight: "пептиды.",
+      subtitle:
+        "Лиофилизированные исследовательские пептиды, чистота ≥99% по ВЭЖХ, хранение при 2–8 °C.",
+      disclaimer: "Только для исследовательских целей. Не для употребления человеком.",
+      packsLabel: "Упаковки",
+      products: {
+        epitalon: {
+          title: "Epitalon",
+          subtitle: "Пептид",
+          description:
+            "Синтетический тетрапептид, изучаемый в исследованиях клеточного старения и биологии теломер.",
+        },
+        ghkCu: {
+          title: "GHK-Cu",
+          subtitle: "Медный трипептид-1",
+          description:
+            "Медьсвязывающий трипептид, изучаемый в исследованиях регенерации кожи и тканей.",
+        },
+        klow: {
+          title: "KLOW",
+          subtitle: "Пептидный комплекс",
+          description:
+            "Многокомпонентный исследовательский пептидный комплекс в одном лиофилизированном флаконе.",
+        },
+        kpv: {
+          title: "KPV",
+          subtitle: "Трипептид",
+          description:
+            "C-концевой трипептид α-МСГ, изучаемый в исследованиях воспалительных процессов.",
+        },
+        motsC: {
+          title: "MOTS-c",
+          subtitle: "Пептид",
+          description:
+            "Пептид митохондриального происхождения, изучаемый в метаболических исследованиях.",
+        },
+        selank: {
+          title: "Selank",
+          subtitle: "Пептид",
+          description:
+            "Синтетический гептапептид — аналог туфтсина, изучаемый в нейробиологических исследованиях.",
+        },
+        semax: {
+          title: "Semax",
+          subtitle: "Пептид",
+          description:
+            "Синтетический аналог АКТГ(4–10), изучаемый в нейробиологических исследованиях.",
+        },
+        sermorelin: {
+          title: "Sermorelin",
+          subtitle: "Пептид",
+          description:
+            "Аналог ГРГ(1–29), изучаемый в исследованиях гормона роста.",
+        },
+        tb500: {
+          title: "TB-500",
+          subtitle: "Тимозин бета-4",
+          description:
+            "Синтетический фрагмент тимозина бета-4, изучаемый в исследованиях восстановления тканей.",
+        },
+        tesamorelin: {
+          title: "Tesamorelin",
+          subtitle: "Пептид",
+          description:
+            "Стабилизированный аналог ГРГ, изучаемый в исследованиях гормона роста.",
+        },
       },
     },
     comparison: {
@@ -756,6 +901,7 @@ export const translations = {
       cardholder: "Имя владельца",
       cardSecureNote: "Защищено 3-D Secure. Платёж обрабатывается лицензированным платёжным провайдером.",
       strength: "Дозировка",
+      pack: "Упаковка",
       quantity: "Количество",
       subtotal: "Товары",
       delivery: "Доставка",

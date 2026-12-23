@@ -29,6 +29,7 @@ import { useLanguage } from "@/lib/language-context";
 import { translations } from "@/lib/translations";
 import {
   findProduct,
+  productInfo,
   formatRub,
   formatStrength,
   type CatalogProduct,
@@ -320,7 +321,6 @@ function CardPreview({
 export function Checkout({ productId }: { productId?: string }) {
   const { language } = useLanguage();
   const t = translations[language].checkout;
-  const portfolio = translations[language].portfolio;
   const product = findProduct(productId);
 
   if (!product) {
@@ -339,24 +339,21 @@ export function Checkout({ productId }: { productId?: string }) {
     );
   }
 
-  return <CheckoutForm key={product.id} product={product} t={t} portfolio={portfolio} language={language} />;
+  return <CheckoutForm key={product.id} product={product} t={t} language={language} />;
 }
 
 type CheckoutT = (typeof translations)["en" | "ru"]["checkout"];
-type PortfolioT = (typeof translations)["en" | "ru"]["portfolio"];
 
 function CheckoutForm({
   product,
   t,
-  portfolio,
   language,
 }: {
   product: CatalogProduct;
   t: CheckoutT;
-  portfolio: PortfolioT;
   language: "en" | "ru";
 }) {
-  const info = portfolio.products[product.translationKey];
+  const info = productInfo(product, language);
 
   const [strengthIndex, setStrengthIndex] = useState(0);
   const [qty, setQty] = useState(1);
@@ -784,12 +781,12 @@ function CheckoutForm({
 
             <div>
               <p className="mb-2 text-xs font-medium uppercase tracking-widest text-neutral-400">
-                {t.strength}
+                {product.line === "research" ? t.pack : t.strength}
               </p>
               <div className="flex flex-wrap gap-2">
                 {product.strengths.map((s, i) => (
                   <button
-                    key={s.mg}
+                    key={s.mg ?? s.doses}
                     type="button"
                     onClick={() => setStrengthIndex(i)}
                     aria-pressed={i === strengthIndex}
