@@ -4,7 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, Check } from "lucide-react";
 import { cn } from "@/lib/utils";
-import { findProduct, formatRub, lowestPrice, type ProductId } from "@/lib/catalog";
+import { CATALOG, formatRub, lowestPrice } from "@/lib/catalog";
 import { useLanguage } from "@/lib/language-context";
 import { translations } from "@/lib/translations";
 
@@ -13,13 +13,16 @@ export function Portfolio() {
   const t = translations[language].portfolio;
   const p = t.products;
 
-  // Retatrutide pen, then vial, then tablets — each
-  // row alternates image/content sides.
-  const items = [
-    { id: "retatrutide-pen" as ProductId, src: "/products/retatrutide-pen-v2.jpg", strengths: t.strengths.retatrutidePen, ...p.retatrutidePen },
-    { id: "retatrutide-vial" as ProductId, src: "/products/retatrutide-vial-v2.jpg", strengths: t.strengths.retatrutideVial, ...p.retatrutideVial },
-    { id: "orforglipron" as ProductId, src: "/products/orforglipron-tablets.png", strengths: t.strengths.orforglipron, ...p.orforglipron },
-  ];
+  // Every product in catalog order (Retatrutide pen, vial, Orforglipron,
+  // then the peptide vials) — each row alternates image/content sides.
+  const items = CATALOG.map((product) => ({
+    id: product.id,
+    src: product.image,
+    strengths: t.strengths[product.translationKey],
+    soldInPacks: product.strengths.some((s) => s.doses !== undefined),
+    fromPrice: lowestPrice(product),
+    ...p[product.translationKey],
+  }));
 
   return (
     <section id="portfolio" className="relative px-6 pt-24 pb-8 md:pt-32 md:pb-12">
@@ -101,7 +104,7 @@ export function Portfolio() {
                   </ul>
 
                   <div className="mt-2 border-t border-neutral-100 pt-4 text-xs tracking-wide text-neutral-400 uppercase">
-                    {t.strengthsLabel}{" "}
+                    {item.soldInPacks ? t.packsLabel : t.strengthsLabel}{" "}
                     <span className="font-medium text-neutral-700 normal-case">
                       {item.strengths}
                     </span>
@@ -111,7 +114,7 @@ export function Portfolio() {
                     <p className="text-lg font-medium text-neutral-900">
                       {t.fromPrice.replace(
                         "{price}",
-                        formatRub(lowestPrice(findProduct(item.id)!)),
+                        formatRub(item.fromPrice),
                       )}
                     </p>
                     <Link

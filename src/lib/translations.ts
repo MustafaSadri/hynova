@@ -9,7 +9,6 @@ export const translations = {
     nav: {
       home: "Home",
       portfolio: "Portfolio",
-      research: "Coming Soon",
       about: "About Us",
       quality: "Quality & Compliance",
       contact: "Contact",
@@ -47,8 +46,9 @@ export const translations = {
       headingPlain: "Discover ",
       headingHighlight: "What's Possible.",
       subtitle:
-        "Four formulations, manufactured and verified to the same rigorous standard — across pens, vials, and oral tablets.",
+        "Our full range of formulations, manufactured and verified to the same rigorous standard — across pens, vials, and oral tablets.",
       strengthsLabel: "Strengths",
+      packsLabel: "Packs",
       buyNow: "Buy now",
       fromPrice: "from {price}",
       products: {
@@ -91,83 +91,151 @@ export const translations = {
             "Room-temperature stable — easy to store and travel with",
           ],
         },
+        epitalon: {
+          title: "Epitalon",
+          subtitle: "Peptide",
+          alt: "Epitalon Peptide packaging",
+          category: "Tetrapeptide · Lyophilized",
+          description:
+            "Synthetic tetrapeptide associated with cellular ageing and telomere biology.",
+          highlights: [
+            "≥99% purity verified by HPLC",
+            "Lyophilized for long-term stability",
+            "Cold-chain storage at 2–8 °C",
+          ],
+        },
+        ghkCu: {
+          title: "GHK-Cu",
+          subtitle: "Copper Tripeptide-1",
+          alt: "GHK-Cu Copper Tripeptide-1 packaging",
+          category: "Copper Peptide · Lyophilized",
+          description:
+            "Copper-binding tripeptide known for its role in skin and tissue regeneration.",
+          highlights: [
+            "≥99% purity verified by HPLC",
+            "Lyophilized for long-term stability",
+            "Cold-chain storage at 2–8 °C",
+          ],
+        },
+        klow: {
+          title: "KLOW",
+          subtitle: "Peptide Complex",
+          alt: "KLOW Peptide Complex packaging",
+          category: "Peptide Complex · Lyophilized",
+          description:
+            "Multi-peptide complex supplied in a single lyophilized vial.",
+          highlights: [
+            "≥99% purity verified by HPLC",
+            "Lyophilized for long-term stability",
+            "Cold-chain storage at 2–8 °C",
+          ],
+        },
+        kpv: {
+          title: "KPV",
+          subtitle: "Tripeptide",
+          alt: "KPV Tripeptide packaging",
+          category: "Tripeptide · Lyophilized",
+          description:
+            "Tripeptide fragment of α-MSH known for its anti-inflammatory activity.",
+          highlights: [
+            "≥99% purity verified by HPLC",
+            "Lyophilized for long-term stability",
+            "Cold-chain storage at 2–8 °C",
+          ],
+        },
+        motsC: {
+          title: "MOTS-c",
+          subtitle: "Peptide",
+          alt: "MOTS-c Peptide packaging",
+          category: "Mitochondrial Peptide · Lyophilized",
+          description:
+            "Mitochondria-derived peptide involved in metabolic regulation.",
+          highlights: [
+            "≥99% purity verified by HPLC",
+            "Lyophilized for long-term stability",
+            "Cold-chain storage at 2–8 °C",
+          ],
+        },
+        selank: {
+          title: "Selank",
+          subtitle: "Peptide",
+          alt: "Selank Peptide packaging",
+          category: "Heptapeptide · Lyophilized",
+          description:
+            "Synthetic heptapeptide, an analogue of the natural peptide tuftsin.",
+          highlights: [
+            "≥99% purity verified by HPLC",
+            "Lyophilized for long-term stability",
+            "Cold-chain storage at 2–8 °C",
+          ],
+        },
+        semax: {
+          title: "Semax",
+          subtitle: "Peptide",
+          alt: "Semax Peptide packaging",
+          category: "Heptapeptide · Lyophilized",
+          description:
+            "Synthetic peptide analogue of ACTH(4–10).",
+          highlights: [
+            "≥99% purity verified by HPLC",
+            "Lyophilized for long-term stability",
+            "Cold-chain storage at 2–8 °C",
+          ],
+        },
+        sermorelin: {
+          title: "Sermorelin",
+          subtitle: "Peptide",
+          alt: "Sermorelin Peptide packaging",
+          category: "GHRH Analogue · Lyophilized",
+          description:
+            "GHRH(1–29) analogue that supports natural growth hormone release.",
+          highlights: [
+            "≥99% purity verified by HPLC",
+            "Lyophilized for long-term stability",
+            "Cold-chain storage at 2–8 °C",
+          ],
+        },
+        tb500: {
+          title: "TB-500",
+          subtitle: "Thymosin Beta-4",
+          alt: "TB-500 Thymosin Beta-4 packaging",
+          category: "Thymosin Beta-4 Fragment · Lyophilized",
+          description:
+            "Synthetic fragment of thymosin beta-4, associated with tissue repair.",
+          highlights: [
+            "≥99% purity verified by HPLC",
+            "Lyophilized for long-term stability",
+            "Cold-chain storage at 2–8 °C",
+          ],
+        },
+        tesamorelin: {
+          title: "Tesamorelin",
+          subtitle: "Peptide",
+          alt: "Tesamorelin Peptide packaging",
+          category: "GHRH Analogue · Lyophilized",
+          description:
+            "Stabilised GHRH analogue that supports growth hormone release.",
+          highlights: [
+            "≥99% purity verified by HPLC",
+            "Lyophilized for long-term stability",
+            "Cold-chain storage at 2–8 °C",
+          ],
+        },
       },
       strengths: {
         retatrutidePen: "2.5 · 5 · 10 mg",
         retatrutideVial: "10 · 20 · 40 · 60 mg",
         orforglipron: "0.8 · 2.5 · 5.5 · 9 · 14.5 mg",
-      },
-    },
-    research: {
-      eyebrow: "Coming Soon",
-      headingPlain: "Upcoming ",
-      headingHighlight: "New Products.",
-      subtitle:
-        "Our next releases are on their way. Pre-book now and we'll reserve your order as soon as they arrive.",
-      comingSoon: "Coming soon",
-      prebook: "Pre-book",
-      packsLabel: "Packs",
-      products: {
-        epitalon: {
-          title: "Epitalon",
-          subtitle: "Peptide",
-          description:
-            "Synthetic tetrapeptide associated with cellular ageing and telomere biology.",
-        },
-        ghkCu: {
-          title: "GHK-Cu",
-          subtitle: "Copper Tripeptide-1",
-          description:
-            "Copper-binding tripeptide known for its role in skin and tissue regeneration.",
-        },
-        klow: {
-          title: "KLOW",
-          subtitle: "Peptide Complex",
-          description:
-            "Multi-peptide complex supplied in a single lyophilized vial.",
-        },
-        kpv: {
-          title: "KPV",
-          subtitle: "Tripeptide",
-          description:
-            "Tripeptide fragment of α-MSH known for its anti-inflammatory activity.",
-        },
-        motsC: {
-          title: "MOTS-c",
-          subtitle: "Peptide",
-          description:
-            "Mitochondria-derived peptide involved in metabolic regulation.",
-        },
-        selank: {
-          title: "Selank",
-          subtitle: "Peptide",
-          description:
-            "Synthetic heptapeptide, an analogue of the natural peptide tuftsin.",
-        },
-        semax: {
-          title: "Semax",
-          subtitle: "Peptide",
-          description:
-            "Synthetic peptide analogue of ACTH(4–10).",
-        },
-        sermorelin: {
-          title: "Sermorelin",
-          subtitle: "Peptide",
-          description:
-            "GHRH(1–29) analogue that supports natural growth hormone release.",
-        },
-        tb500: {
-          title: "TB-500",
-          subtitle: "Thymosin Beta-4",
-          description:
-            "Synthetic fragment of thymosin beta-4, associated with tissue repair.",
-        },
-        tesamorelin: {
-          title: "Tesamorelin",
-          subtitle: "Peptide",
-          description:
-            "Stabilised GHRH analogue that supports growth hormone release.",
-        },
+        epitalon: "10 · 20 · 30 doses",
+        ghkCu: "10 · 20 · 30 doses",
+        klow: "10 · 20 · 30 doses",
+        kpv: "10 · 20 · 30 doses",
+        motsC: "10 · 20 · 30 doses",
+        selank: "10 · 20 · 30 doses",
+        semax: "10 · 20 · 30 doses",
+        sermorelin: "10 · 20 · 30 doses",
+        tb500: "10 · 20 · 30 doses",
+        tesamorelin: "10 · 20 · 30 doses",
       },
     },
     comparison: {
@@ -471,19 +539,6 @@ export const translations = {
       continueShopping: "Continue shopping",
       productNotFound: "Choose a product to start your order.",
       goToPortfolio: "Go to portfolio",
-      prebook: {
-        back: "Back to new products",
-        headingPlain: "Pre-book ",
-        headingHighlight: "Now.",
-        subtitle: "This product is coming soon. Reserve it now and we'll ship it as soon as it arrives.",
-        placeOrder: "Confirm pre-booking",
-        pay: "Pre-book · pay {amount}",
-        successTitle: "Thank you, your pre-booking is confirmed.",
-        successBodyCod:
-          "Our manager will call you when the product arrives. You'll pay the courier on delivery.",
-        successBodyCard:
-          "Your payment was successful. Our manager will call you as soon as the product arrives.",
-      },
     },
   },
 
@@ -491,7 +546,6 @@ export const translations = {
     nav: {
       home: "Главная",
       portfolio: "Портфолио",
-      research: "Скоро",
       about: "О нас",
       quality: "Контроль качества",
       contact: "Контакты",
@@ -533,6 +587,7 @@ export const translations = {
       subtitle:
         "Терапии метаболического здоровья нового поколения — точно разработанные для максимальной эффективности, безопасности и удобства пациентов.",
       strengthsLabel: "Дозировки",
+      packsLabel: "Упаковки",
       buyNow: "Купить",
       fromPrice: "от {price}",
       products: {
@@ -575,83 +630,151 @@ export const translations = {
             "Стабилен при комнатной температуре — удобно хранить и брать с собой",
           ],
         },
+        epitalon: {
+          title: "Epitalon",
+          subtitle: "Пептид",
+          alt: "Epitalon Пептид упаковка",
+          category: "Тетрапептид · Лиофилизированный",
+          description:
+            "Синтетический тетрапептид, связанный с процессами клеточного старения и биологией теломер.",
+          highlights: [
+            "Чистота ≥99%, подтверждённая ВЭЖХ",
+            "Лиофилизирован для длительной стабильности",
+            "Хранение при 2–8 °C с соблюдением холодовой цепи",
+          ],
+        },
+        ghkCu: {
+          title: "GHK-Cu",
+          subtitle: "Медный трипептид-1",
+          alt: "GHK-Cu Медный трипептид-1 упаковка",
+          category: "Медный пептид · Лиофилизированный",
+          description:
+            "Медьсвязывающий трипептид, известный своей ролью в регенерации кожи и тканей.",
+          highlights: [
+            "Чистота ≥99%, подтверждённая ВЭЖХ",
+            "Лиофилизирован для длительной стабильности",
+            "Хранение при 2–8 °C с соблюдением холодовой цепи",
+          ],
+        },
+        klow: {
+          title: "KLOW",
+          subtitle: "Пептидный комплекс",
+          alt: "KLOW Пептидный комплекс упаковка",
+          category: "Пептидный комплекс · Лиофилизированный",
+          description:
+            "Многокомпонентный пептидный комплекс в одном лиофилизированном флаконе.",
+          highlights: [
+            "Чистота ≥99%, подтверждённая ВЭЖХ",
+            "Лиофилизирован для длительной стабильности",
+            "Хранение при 2–8 °C с соблюдением холодовой цепи",
+          ],
+        },
+        kpv: {
+          title: "KPV",
+          subtitle: "Трипептид",
+          alt: "KPV Трипептид упаковка",
+          category: "Трипептид · Лиофилизированный",
+          description:
+            "Трипептидный фрагмент α-МСГ, известный своим противовоспалительным действием.",
+          highlights: [
+            "Чистота ≥99%, подтверждённая ВЭЖХ",
+            "Лиофилизирован для длительной стабильности",
+            "Хранение при 2–8 °C с соблюдением холодовой цепи",
+          ],
+        },
+        motsC: {
+          title: "MOTS-c",
+          subtitle: "Пептид",
+          alt: "MOTS-c Пептид упаковка",
+          category: "Митохондриальный пептид · Лиофилизированный",
+          description:
+            "Пептид митохондриального происхождения, участвующий в регуляции метаболизма.",
+          highlights: [
+            "Чистота ≥99%, подтверждённая ВЭЖХ",
+            "Лиофилизирован для длительной стабильности",
+            "Хранение при 2–8 °C с соблюдением холодовой цепи",
+          ],
+        },
+        selank: {
+          title: "Selank",
+          subtitle: "Пептид",
+          alt: "Selank Пептид упаковка",
+          category: "Гептапептид · Лиофилизированный",
+          description:
+            "Синтетический гептапептид — аналог природного пептида туфтсина.",
+          highlights: [
+            "Чистота ≥99%, подтверждённая ВЭЖХ",
+            "Лиофилизирован для длительной стабильности",
+            "Хранение при 2–8 °C с соблюдением холодовой цепи",
+          ],
+        },
+        semax: {
+          title: "Semax",
+          subtitle: "Пептид",
+          alt: "Semax Пептид упаковка",
+          category: "Гептапептид · Лиофилизированный",
+          description:
+            "Синтетический пептидный аналог АКТГ(4–10).",
+          highlights: [
+            "Чистота ≥99%, подтверждённая ВЭЖХ",
+            "Лиофилизирован для длительной стабильности",
+            "Хранение при 2–8 °C с соблюдением холодовой цепи",
+          ],
+        },
+        sermorelin: {
+          title: "Sermorelin",
+          subtitle: "Пептид",
+          alt: "Sermorelin Пептид упаковка",
+          category: "Аналог ГРГ · Лиофилизированный",
+          description:
+            "Аналог ГРГ(1–29), поддерживающий естественную выработку гормона роста.",
+          highlights: [
+            "Чистота ≥99%, подтверждённая ВЭЖХ",
+            "Лиофилизирован для длительной стабильности",
+            "Хранение при 2–8 °C с соблюдением холодовой цепи",
+          ],
+        },
+        tb500: {
+          title: "TB-500",
+          subtitle: "Тимозин бета-4",
+          alt: "TB-500 Тимозин бета-4 упаковка",
+          category: "Фрагмент тимозина бета-4 · Лиофилизированный",
+          description:
+            "Синтетический фрагмент тимозина бета-4, связанный с восстановлением тканей.",
+          highlights: [
+            "Чистота ≥99%, подтверждённая ВЭЖХ",
+            "Лиофилизирован для длительной стабильности",
+            "Хранение при 2–8 °C с соблюдением холодовой цепи",
+          ],
+        },
+        tesamorelin: {
+          title: "Tesamorelin",
+          subtitle: "Пептид",
+          alt: "Tesamorelin Пептид упаковка",
+          category: "Аналог ГРГ · Лиофилизированный",
+          description:
+            "Стабилизированный аналог ГРГ, поддерживающий выработку гормона роста.",
+          highlights: [
+            "Чистота ≥99%, подтверждённая ВЭЖХ",
+            "Лиофилизирован для длительной стабильности",
+            "Хранение при 2–8 °C с соблюдением холодовой цепи",
+          ],
+        },
       },
       strengths: {
         retatrutidePen: "2,5 · 5 · 10 мг",
         retatrutideVial: "10 · 20 · 40 · 60 мг",
         orforglipron: "0,8 · 2,5 · 5,5 · 9 · 14,5 мг",
-      },
-    },
-    research: {
-      eyebrow: "Скоро в продаже",
-      headingPlain: "Новые ",
-      headingHighlight: "продукты.",
-      subtitle:
-        "Наши новинки уже в пути. Оформите предзаказ сейчас — мы зарезервируем ваш заказ, как только они поступят.",
-      comingSoon: "Скоро",
-      prebook: "Предзаказ",
-      packsLabel: "Упаковки",
-      products: {
-        epitalon: {
-          title: "Epitalon",
-          subtitle: "Пептид",
-          description:
-            "Синтетический тетрапептид, связанный с процессами клеточного старения и биологией теломер.",
-        },
-        ghkCu: {
-          title: "GHK-Cu",
-          subtitle: "Медный трипептид-1",
-          description:
-            "Медьсвязывающий трипептид, известный своей ролью в регенерации кожи и тканей.",
-        },
-        klow: {
-          title: "KLOW",
-          subtitle: "Пептидный комплекс",
-          description:
-            "Многокомпонентный пептидный комплекс в одном лиофилизированном флаконе.",
-        },
-        kpv: {
-          title: "KPV",
-          subtitle: "Трипептид",
-          description:
-            "Трипептидный фрагмент α-МСГ, известный своим противовоспалительным действием.",
-        },
-        motsC: {
-          title: "MOTS-c",
-          subtitle: "Пептид",
-          description:
-            "Пептид митохондриального происхождения, участвующий в регуляции метаболизма.",
-        },
-        selank: {
-          title: "Selank",
-          subtitle: "Пептид",
-          description:
-            "Синтетический гептапептид — аналог природного пептида туфтсина.",
-        },
-        semax: {
-          title: "Semax",
-          subtitle: "Пептид",
-          description:
-            "Синтетический пептидный аналог АКТГ(4–10).",
-        },
-        sermorelin: {
-          title: "Sermorelin",
-          subtitle: "Пептид",
-          description:
-            "Аналог ГРГ(1–29), поддерживающий естественную выработку гормона роста.",
-        },
-        tb500: {
-          title: "TB-500",
-          subtitle: "Тимозин бета-4",
-          description:
-            "Синтетический фрагмент тимозина бета-4, связанный с восстановлением тканей.",
-        },
-        tesamorelin: {
-          title: "Tesamorelin",
-          subtitle: "Пептид",
-          description:
-            "Стабилизированный аналог ГРГ, поддерживающий выработку гормона роста.",
-        },
+        epitalon: "10 · 20 · 30 доз",
+        ghkCu: "10 · 20 · 30 доз",
+        klow: "10 · 20 · 30 доз",
+        kpv: "10 · 20 · 30 доз",
+        motsC: "10 · 20 · 30 доз",
+        selank: "10 · 20 · 30 доз",
+        semax: "10 · 20 · 30 доз",
+        sermorelin: "10 · 20 · 30 доз",
+        tb500: "10 · 20 · 30 доз",
+        tesamorelin: "10 · 20 · 30 доз",
       },
     },
     comparison: {
@@ -955,19 +1078,6 @@ export const translations = {
       continueShopping: "Продолжить покупки",
       productNotFound: "Выберите продукт, чтобы оформить заказ.",
       goToPortfolio: "Перейти в портфолио",
-      prebook: {
-        back: "Назад к новинкам",
-        headingPlain: "Оформление ",
-        headingHighlight: "предзаказа.",
-        subtitle: "Этот продукт скоро поступит в продажу. Зарезервируйте его сейчас — мы отправим заказ сразу после поступления.",
-        placeOrder: "Подтвердить предзаказ",
-        pay: "Предзаказ · оплатить {amount}",
-        successTitle: "Спасибо, ваш предзаказ оформлен.",
-        successBodyCod:
-          "Менеджер позвонит вам, когда продукт поступит. Оплата — курьеру при получении.",
-        successBodyCard:
-          "Оплата прошла успешно. Менеджер позвонит вам, как только продукт поступит.",
-      },
     },
   },
 } as const;

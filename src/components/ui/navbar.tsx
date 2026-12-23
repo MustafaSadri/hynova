@@ -62,12 +62,6 @@ export function Navbar() {
       url: isHome ? "#portfolio" : "/#portfolio",
       onClick: isHome ? scrollToId("portfolio") : undefined,
     },
-    {
-      id: 6,
-      title: t.research,
-      url: isHome ? "#upcoming" : "/#upcoming",
-      onClick: isHome ? scrollToId("upcoming") : undefined,
-    },
     { id: 4, title: t.quality, url: "/quality-compliance" },
     {
       id: 5,

@@ -6,7 +6,7 @@
 
 import { translations } from "@/lib/translations";
 
-export type ResearchKey = keyof (typeof translations)["en"]["research"]["products"];
+export type ProductKey = keyof (typeof translations)["en"]["portfolio"]["products"];
 
 export type ProductId =
   | "retatrutide-pen"
@@ -25,7 +25,7 @@ export type ProductId =
 
 /**
  * One buyable option of a product. Main products are sold by strength
- * (`mg`); research peptides are sold by pack size (`doses`), with no mg shown.
+ * (`mg`); peptide vials are sold by pack size (`doses`), with no mg shown.
  */
 export interface CatalogStrength {
   /** Milligrams per dose, as a string so "2.5" keeps its exact spelling. */
@@ -35,31 +35,30 @@ export interface CatalogStrength {
   priceRub: number;
 }
 
-export type CatalogProduct =
-  | {
-      id: ProductId;
-      line: "main";
-      /** Key into translations.portfolio.products for title/subtitle/alt. */
-      translationKey: "retatrutidePen" | "retatrutideVial" | "orforglipron";
-      image: string;
-      /** Pens hold several doses, shown as "<mg> × <n>". */
-      dosesPerUnit?: number;
-      strengths: CatalogStrength[];
-    }
-  | {
-      id: ProductId;
-      line: "research";
-      /** Key into translations.research.products for subtitle/description. */
-      translationKey: ResearchKey;
-      image: string;
-      dosesPerUnit?: undefined;
-      strengths: CatalogStrength[];
-    };
+export interface CatalogProduct {
+  id: ProductId;
+  /** Key into translations.portfolio.products for title/subtitle/alt. */
+  translationKey: ProductKey;
+  image: string;
+  /** Pens hold several doses, shown as "<mg> × <n>". */
+  dosesPerUnit?: number;
+  strengths: CatalogStrength[];
+}
+
+const PEPTIDE_DOSES = [10, 20, 30];
+
+function peptide(id: ProductId, key: ProductKey, prices: number[]): CatalogProduct {
+  return {
+    id,
+    translationKey: key,
+    image: `/products/research/${id}.jpg`,
+    strengths: PEPTIDE_DOSES.map((doses, i) => ({ doses, priceRub: prices[i] })),
+  };
+}
 
 export const CATALOG: CatalogProduct[] = [
   {
     id: "retatrutide-pen",
-    line: "main",
     translationKey: "retatrutidePen",
     image: "/products/retatrutide-pen-v2.jpg",
     dosesPerUnit: 4,
@@ -71,7 +70,6 @@ export const CATALOG: CatalogProduct[] = [
   },
   {
     id: "retatrutide-vial",
-    line: "main",
     translationKey: "retatrutideVial",
     image: "/products/retatrutide-vial-v2.jpg",
     strengths: [
@@ -83,7 +81,6 @@ export const CATALOG: CatalogProduct[] = [
   },
   {
     id: "orforglipron",
-    line: "main",
     translationKey: "orforglipron",
     image: "/products/orforglipron-tablets.png",
     strengths: [
@@ -94,38 +91,22 @@ export const CATALOG: CatalogProduct[] = [
       { mg: "14.5", priceRub: 22900 },
     ],
   },
-];
-
-
-// Research peptides — sold in packs of 10, 20 or 30 doses (no mg shown).
-// PROTOTYPE PRICES AND DOSE COUNTS: placeholders, not real values.
-const RESEARCH_DOSES = [10, 20, 30];
-
-function research(id: ProductId, key: ResearchKey, prices: number[]): CatalogProduct {
-  return {
-    id,
-    line: "research",
-    translationKey: key,
-    image: `/products/research/${id}.jpg`,
-    strengths: RESEARCH_DOSES.map((doses, i) => ({ doses, priceRub: prices[i] })),
-  };
-}
-
-export const RESEARCH_CATALOG: CatalogProduct[] = [
-  research("epitalon", "epitalon", [6900, 12900, 17900]),
-  research("ghk-cu", "ghkCu", [7900, 14500, 19900]),
-  research("klow", "klow", [12900, 23900, 33900]),
-  research("kpv", "kpv", [6500, 11900, 16900]),
-  research("mots-c", "motsC", [9900, 18500, 25900]),
-  research("selank", "selank", [5900, 10900, 15500]),
-  research("semax", "semax", [5900, 10900, 15500]),
-  research("sermorelin", "sermorelin", [8900, 16500, 22900]),
-  research("tb-500", "tb500", [9500, 17500, 24500]),
-  research("tesamorelin", "tesamorelin", [11900, 21900, 30900]),
+  // Peptide vials — sold in packs of 10, 20 or 30 doses (no mg shown).
+  // PROTOTYPE PRICES AND DOSE COUNTS: placeholders, not real values.
+  peptide("epitalon", "epitalon", [6900, 12900, 17900]),
+  peptide("ghk-cu", "ghkCu", [7900, 14500, 19900]),
+  peptide("klow", "klow", [12900, 23900, 33900]),
+  peptide("kpv", "kpv", [6500, 11900, 16900]),
+  peptide("mots-c", "motsC", [9900, 18500, 25900]),
+  peptide("selank", "selank", [5900, 10900, 15500]),
+  peptide("semax", "semax", [5900, 10900, 15500]),
+  peptide("sermorelin", "sermorelin", [8900, 16500, 22900]),
+  peptide("tb-500", "tb500", [9500, 17500, 24500]),
+  peptide("tesamorelin", "tesamorelin", [11900, 21900, 30900]),
 ];
 
 export function findProduct(id: string | undefined): CatalogProduct | undefined {
-  return [...CATALOG, ...RESEARCH_CATALOG].find((p) => p.id === id);
+  return CATALOG.find((p) => p.id === id);
 }
 
 /** Title, subtitle and image alt text for any product, in the given language. */
@@ -133,10 +114,7 @@ export function productInfo(
   product: CatalogProduct,
   language: "en" | "ru",
 ): { title: string; subtitle: string; alt: string } {
-  const t = translations[language];
-  if (product.line === "main") return t.portfolio.products[product.translationKey];
-  const r = t.research.products[product.translationKey];
-  return { title: r.title, subtitle: r.subtitle, alt: `${r.title} ${r.subtitle}` };
+  return translations[language].portfolio.products[product.translationKey];
 }
 
 /** "10 doses" / "10 доз", with Russian plural forms. */
