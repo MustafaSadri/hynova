@@ -1,8 +1,10 @@
 "use client";
 
 import Image from "next/image";
-import { Check } from "lucide-react";
+import Link from "next/link";
+import { ArrowRight, Check } from "lucide-react";
 import { cn } from "@/lib/utils";
+import { findProduct, formatRub, lowestPrice, type ProductId } from "@/lib/catalog";
 import { useLanguage } from "@/lib/language-context";
 import { translations } from "@/lib/translations";
 
@@ -14,9 +16,9 @@ export function Portfolio() {
   // Retatrutide pen, then vial, then tablets — each
   // row alternates image/content sides.
   const items = [
-    { src: "/products/retatrutide-pen-v2.jpg", strengths: t.strengths.retatrutidePen, ...p.retatrutidePen },
-    { src: "/products/retatrutide-vial-v2.jpg", strengths: t.strengths.retatrutideVial, ...p.retatrutideVial },
-    { src: "/products/orforglipron-tablets.png", strengths: t.strengths.orforglipron, ...p.orforglipron },
+    { id: "retatrutide-pen" as ProductId, src: "/products/retatrutide-pen-v2.jpg", strengths: t.strengths.retatrutidePen, ...p.retatrutidePen },
+    { id: "retatrutide-vial" as ProductId, src: "/products/retatrutide-vial-v2.jpg", strengths: t.strengths.retatrutideVial, ...p.retatrutideVial },
+    { id: "orforglipron" as ProductId, src: "/products/orforglipron-tablets.png", strengths: t.strengths.orforglipron, ...p.orforglipron },
   ];
 
   return (
@@ -103,6 +105,22 @@ export function Portfolio() {
                     <span className="font-medium text-neutral-700 normal-case">
                       {item.strengths}
                     </span>
+                  </div>
+
+                  <div className="flex flex-wrap items-center justify-between gap-4">
+                    <p className="text-lg font-medium text-neutral-900">
+                      {t.fromPrice.replace(
+                        "{price}",
+                        formatRub(lowestPrice(findProduct(item.id)!)),
+                      )}
+                    </p>
+                    <Link
+                      href={`/checkout?product=${item.id}`}
+                      className="inline-flex h-11 items-center gap-2 rounded-full bg-gradient-to-r from-teal-500 to-cyan-500 px-6 text-sm font-medium text-white shadow-[0_8px_20px_rgba(13,148,136,0.25)] transition hover:from-teal-400 hover:to-cyan-400"
+                    >
+                      {t.buyNow}
+                      <ArrowRight className="size-4" />
+                    </Link>
                   </div>
                 </div>
               </article>
